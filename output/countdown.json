@@ -2,14 +2,14 @@
   "title": "Mi cumpleaños / Navidad",
   "start_date": null,
   "target_date": "2026-12-25",
-  "days_remaining": 0,
+  "days_remaining": -1,
   "progress": null,
   "category": "🎄 Christmas",
   "icon": "🎄",
   "status": "COMPLETED",
   "notes": "",
   "titleDisplay": "Mi cumpleaños / Navidad",
-  "daysDisplay": "0",
+  "daysDisplay": "-1",
   "progressDisplay": "",
   "notesDisplay": ""
 }
